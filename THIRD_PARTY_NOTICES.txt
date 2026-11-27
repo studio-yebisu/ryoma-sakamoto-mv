@@ -1,0 +1,52 @@
+THIRD-PARTY SOFTWARE, MODEL, AND FONT NOTICES
+Project: 龍馬黎明 — RYOMA REIMEI (Local MV & Exhibition Website)
+========================================================================
+
+1. YuE2-3B Music Generation Weights
+   Models: m-a-p/YuE2-3B and m-a-p/YuE2-Vae
+   License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+   Usage: Local instrumental audio synthesis (RTX 4090). Non-commercial weights.
+
+2. Earshot Sound Effects Bank
+   Source: Leonxlnx/earshot (48 kHz / 24-bit deterministic CPU synthesis)
+   License: MIT License
+------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Leon Lin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+3. SIL Open Font License 1.1 Fonts (WOFF2 Subsets)
+   - Dela Gothic One (Copyright 2020 The Dela Gothic Project Authors)
+     Full text: assets/fonts/OFL-DelaGothicOne.txt
+   - Zen Old Mincho (Copyright 2021 The Zen Old Mincho Project Authors)
+     Full text: assets/fonts/OFL-ZenOldMincho.txt
+   - Archivo (Copyright 2020 The Archivo Project Authors)
+     Full text: assets/fonts/OFL-Archivo.txt
+   - M PLUS 1 Code (Copyright 2021 The M+ FONTS Project Authors)
+     Full text: assets/fonts/OFL-MPLUS1Code.txt
+   License: SIL Open Font License Version 1.1 (OFL-1.1)
+
+4. Local Visual & Video Pipeline
+   - Plates (5): local_ukiyoe_woodblock_composer_fallback
+   - Motion clips status: unavailable_comfy8190_busy
+   - Local coaster perspective portrait isolation (OpenCV/Pillow)
+   - ComfyUI 8190 stayed reserved for background jobs (Qwen Image 2.1 and MiniMax H3 were not used)
+   - Deterministic 60fps Playwright WebCodecs/Canvas + FFmpeg JIZURA MV (1920x1080 H.264/AAC)
